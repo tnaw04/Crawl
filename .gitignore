@@ -1,0 +1,6 @@
+.venv/
+animal_videos/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
